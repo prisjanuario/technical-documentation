@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Documentation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav id="navbar">
+        <header>JavaScript Documentation</header>
+        <ul>
+            <li><a class="nav-link" href="#Introduction">Introduction</a></li>
+            <li><a class="nav-link" href="#Variables">Variables</a></li>
+            <li><a class="nav-link" href="#Functions">Functions</a></li>
+            <li><a class="nav-link" href="#Loops">Loops</a></li>
+            <li><a class="nav-link" href="#Objects">Objects</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-doc">
+        <section class="main-section" id="Introduction">
+            <header>Introduction</header>
+            <p>JavaScript is a versatile programming language used for web development, allowing developers to create dynamic content.</p>
+            <p>It is widely used for client-side scripting and works alongside HTML and CSS.</p>
+            <p>JavaScript can also be used in server-side development using Node.js.</p>
+            <code>console.log("Hello, World!");</code>
+        </section>
+
+        <section class="main-section" id="Variables">
+            <header>Variables</header>
+            <p>Variables store data values and can be declared using <code>var</code>, <code>let</code>, or <code>const</code>.</p>
+            <ul>
+                <li><code>var</code> - function-scoped</li>
+                <li><code>let</code> - block-scoped</li>
+                <li><code>const</code> - block-scoped and immutable</li>
+            </ul>
+            <code>let name = "John";</code>
+            <p>Use <code>let</code> or <code>const</code> for best practices.</p>
+        </section>
+
+        <section class="main-section" id="Functions">
+            <header>Functions</header>
+            <p>Functions are reusable blocks of code that perform a task.</p>
+            <p>They are defined using the <code>function</code> keyword or arrow function syntax.</p>
+            <code>function greet() { console.log("Hello!"); }</code>
+            <p>Arrow function example:</p>
+            <code>const greet = () => console.log("Hello!");</code>
+        </section>
+
+        <section class="main-section" id="Loops">
+            <header>Loops</header>
+            <p>Loops allow code to be executed repeatedly based on a condition.</p>
+            <ul>
+                <li><code>for</code> - loops over a range</li>
+                <li><code>while</code> - loops while a condition is true</li>
+                <li><code>do...while</code> - executes at least once</li>
+            </ul>
+            <code>for (let i = 0; i < 5; i++) { console.log(i); }</code>
+            <p>Use loops to iterate over arrays and objects.</p>
+        </section>
+
+        <section class="main-section" id="Objects">
+            <header>Objects</header>
+            <p>Objects store key-value pairs and are fundamental to JavaScript.</p>
+            <p>They can hold multiple values and methods.</p>
+            <code>const person = { name: "Alice", age: 30 };</code>
+            <p>Access values using dot or bracket notation.</p>
+            <code>console.log(person.name);</code>
+        </section>
+    </main>
+</body>
+</html>
